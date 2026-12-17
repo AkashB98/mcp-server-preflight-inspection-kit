@@ -1,0 +1,60 @@
+{
+  "fixtures": {
+    "claim_mismatch_server.json": {
+      "exact_match": true,
+      "expected_findings": 4,
+      "predicted_findings": 4
+    },
+    "clean_server.json": {
+      "exact_match": true,
+      "expected_findings": 0,
+      "predicted_findings": 0
+    },
+    "completeness_server.json": {
+      "exact_match": true,
+      "expected_findings": 5,
+      "predicted_findings": 5
+    },
+    "hidden_instruction_server.json": {
+      "exact_match": true,
+      "expected_findings": 3,
+      "predicted_findings": 3
+    },
+    "mixed_server.json": {
+      "exact_match": true,
+      "expected_findings": 4,
+      "predicted_findings": 4
+    }
+  },
+  "overall": {
+    "fn": 0,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "tp": 16
+  },
+  "passed": true,
+  "per_class": {
+    "claim_mismatch": {
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 5
+    },
+    "completeness": {
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 7
+    },
+    "hidden_instruction": {
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 4
+    }
+  }
+}
